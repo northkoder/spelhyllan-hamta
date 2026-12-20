@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spelhyllan – Farfars spelhylla för gamla spel</title>
+<meta name="description" content="Spelhyllan: gamla DOS-, Windows- och konsolspel på en hylla, med Farfar som berättar. Gratis för Windows 10 och 11.">
+<meta property="og:title" content="Spelhyllan">
+<meta property="og:description" content="Farfars spelhylla för gamla spel. Gratis för Windows 10 och 11.">
+<meta property="og:image" content="stugan.png">
+<link rel="icon" type="image/png" href="ikon.png">
+<style>
+  :root { --natt:#14143a; --natt2:#1d1d52; --gul:#ffd648; --rosa:#ff4fa3; --snö:#eef1ff; --text:#e9ecff; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--natt);
+    background-image:
+      radial-gradient(2px 2px at 10% 20%, #fff8 50%, transparent 51%),
+      radial-gradient(2px 2px at 30% 70%, #fff6 50%, transparent 51%),
+      radial-gradient(2px 2px at 55% 15%, #fff8 50%, transparent 51%),
+      radial-gradient(2px 2px at 80% 40%, #fff6 50%, transparent 51%),
+      radial-gradient(2px 2px at 92% 80%, #fff8 50%, transparent 51%);
+    background-size: 420px 420px;
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, sans-serif;
+    line-height: 1.5;
+  }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; text-align: center; }
+  .logo { image-rendering: pixelated; width: min(568px, 90%); height: auto; margin: 8px 0 4px; }
+  .tag { font-size: 1.15rem; margin: 0 0 24px; opacity: .9; }
+  .stugan { image-rendering: pixelated; width: 100%; max-width: 922px; margin: 0 auto; height: auto; border: 4px solid #000; box-shadow: 8px 8px 0 #000; display: block; }
+  .ladda {
+    display: inline-block; margin: 32px 0 8px; padding: 18px 40px;
+    background: var(--gul); color: #1a1a1a; text-decoration: none;
+    font-weight: 800; font-size: 1.5rem; letter-spacing: .04em; text-transform: uppercase;
+    border: 4px solid #000; box-shadow: 6px 6px 0 var(--rosa);
+    transition: transform .08s, box-shadow .08s;
+  }
+  .ladda:hover { transform: translate(-2px,-2px); box-shadow: 8px 8px 0 var(--rosa); }
+  .ladda:active { transform: translate(4px,4px); box-shadow: 2px 2px 0 var(--rosa); }
+  .liten { font-size: .95rem; opacity: .85; margin: 6px 0; }
+  .liten a { color: var(--gul); }
+  .visually-hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  .rutor { max-width: 922px; margin-left:auto; margin-right:auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 40px; text-align: left; }
+  .ruta { background: var(--natt2); border: 3px solid #000; box-shadow: 5px 5px 0 #000; padding: 16px 18px; }
+  .ruta h2 { margin: 0 0 6px; font-size: 1.05rem; color: var(--gul); }
+  .ruta p { margin: 0; font-size: .95rem; }
+  .steg { max-width: 922px; margin: 40px auto 0; text-align: left; background: var(--snö); color: #1a1a1a; border: 3px solid #000; box-shadow: 5px 5px 0 #000; padding: 18px 22px; }
+  .steg h2 { margin: 0 0 8px; font-size: 1.1rem; }
+  .steg ol { margin: 0; padding-left: 1.3em; }
+  footer { margin-top: 40px; font-size: .85rem; opacity: .7; }
+</style>
+</head>
+<body>
+<main>
+  <h1 class="visually-hidden">Spelhyllan</h1>
+  <p class="tag">Farfars spelhylla för gamla spel. Gratis för Windows 10 och 11.</p>
+
+  <img class="stugan" src="stugan.png" alt="Farfar vinkar framför sin röda stuga i snön" width="922" height="497">
+
+  <a class="ladda" id="ladda" href="https://github.com/northkoder/spelhyllan-hamta/releases/latest/download/Spelhyllan-Setup.exe">Ladda ner Spelhyllan</a>
+  <p class="liten">Spelhyllan-Setup.exe &middot; ca 3 MB &middot; Windows 10 och 11</p>
+  <p class="liten">Utan installation, till exempel på ett USB-minne: <a href="https://github.com/northkoder/spelhyllan-hamta/releases/latest/download/Spelhyllan-portabel.zip">ladda ner zip-filen</a></p>
+
+  <section class="rutor">
+    <div class="ruta"><h2>Alla gamla spel på en hylla</h2><p>DOS, Windows 3.1, gamla Windows-spel och konsolspel som NES, Game Boy, Mega Drive och N64. Spelhyllan känner själv igen spelen.</p></div>
+    <div class="ruta"><h2>Farfar berättar</h2><p>Farfar har något att säga om nästan varje spel, väljer ett spel åt dig och håller koll på dina rekord och märken.</p></div>
+    <div class="ruta"><h2>Dina egna spel</h2><p>Dra och släpp spel du redan har på hyllan. Emulatorerna hämtas av sig själva, och allt ligger i Spelhyllans egen mapp.</p></div>
+    <div class="ruta"><h2>Fria spel och Sopbilen</h2><p>Sopbilen följer med, och klassiska äventyrsspel som är fria för alla hämtar du med ett klick.</p></div>
+  </section>
+
+  <section class="steg">
+    <h2>Så installerar du</h2>
+    <ol>
+      <li>Klicka på Ladda ner Spelhyllan och öppna filen när den har laddats ner.</li>
+      <li>Varnar Windows för en okänd utgivare: klicka på <b>Mer info</b> och sedan <b>Kör ändå</b>.</li>
+      <li>Starta Spelhyllan, skapa din användare och följ Farfars startguide.</li>
+    </ol>
+  </section>
+
+  <footer>Spelhyllan är ett hobbyprojekt. Inga spel som tillhör andra följer med: du lägger in spel som du själv äger, eller fria spel.</footer>
+</main>
+</body>
+</html>
